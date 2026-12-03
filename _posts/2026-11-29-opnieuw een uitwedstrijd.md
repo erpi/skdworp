@@ -25,11 +25,16 @@ draft: false
 noindex: false
 pgn_viewer: false
 ---
+
+Opnieuw een uitwedstrijd naar het pittoreske Wallonie (sigh) <!--more-->
+
+## Eerste ploeg: andermaal kansloos
+
 Dworp 1 mocht nog eens naar het gezellige Caïssa Europe. Misschien hadden ze het verslag van twee weken geleden gelezen, maar deze keer waren ze toch de extra mile gegaan en hadden ze zelfs de chauffage op voorhand opgezet. Daardoor was er wel geen tijd genoeg meer om nog naar de winkel te gaan en moesten we het met kraantjeswater en koffie doen.
 
 We waren nog kanslozer dan vorige ronde, want hun tweede ploeg is nog sterker en bovendien moesten we forfait geven op bord 1 en 3. Daardoor hebben er twee Noord-Fransen voor niets de oversteek gemaakt. Die waren not amused, dus op die manier werd enige Schadenfreude toch ons deel. Een mens moet het hebben van de kleine pleziertjes in het leven, zelfs als ze negatief geïnspireerd zijn.
 
-De enige partij die het vermelden waard is, is die van Frank. Hij speelde een zeeslang die eerst helemaal gewonnen stond (zie stelling) en nadien verzandde in remise, maar die hij toch nog wist te winnen! Franks lange inspanning werd beloond en dat is toch een belangrijk punt, want hierdoor staan we (net) niet op een degradatieplaats.
+De enige partij die het vermelden waard is, is die van Frank. Hij speelde een zeeslang die eerst helemaal gewonnen stond (zie stelling) en nadien verzandde in remise, maar die hij toch nog wist te winnen! Franks lange inspanning werd beloond en dat is toch een belangrijk punt, want hierdoor staan we (net) niet op een degradatieplaats. We hebben nu wel de sterkste ploegen gehad de komende rondes zijn dan ook cruciaal om de nodige punten voor behoud te scoren.
 
 Resultaat: 4,5 - 1,5
 
