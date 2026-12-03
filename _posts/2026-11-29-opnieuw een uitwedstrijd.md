@@ -4,7 +4,7 @@ ni_d1_thuisploeg: Caissa Europe 2
 ni_d2_thuisploeg: Jurbise 1
 ni_d3_thuisploeg: Jurbise 2
 ni_d4_thuisploeg: Leuven Centraal 18
-title: "opnieuw een uit wedstrijd"
+title: "opnieuw een uitwedstrijd"
 auteur: Eric, Diederik
 fotograaf: Dries
 date: 2026-12-03 20:00:00 +0100
@@ -19,7 +19,7 @@ stelling_wit: Stefano Sicilia
 stelling_zwart: Frank
 stelling_uitleg: Ongetwijfeld zou Frank elke keer de winst zien als je hem deze stelling zou voorleggen maar na 4u spel blijven er soms restbeelden in je hoofd spoken.
 stelling_oplossing: Dxg3! En wit kan de 2 vrijpionnen niet stoppen na hxg3.
-description: "opnieuw een uit wedstrijd"
+description: "opnieuw een uitwedstrijd"
 image:
 draft: false
 noindex: false
