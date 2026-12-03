@@ -4,7 +4,7 @@ ni_d1_thuisploeg: Caissa Europe 2
 ni_d2_thuisploeg: Jurbise 1
 ni_d3_thuisploeg: Jurbise 2
 ni_d4_thuisploeg: Leuven Centraal 18
-title: "Een nieuwe start"
+title: "opnieuw een uit wedstrijd"
 auteur: Eric, Diederik
 fotograaf: Dries
 date: 2026-12-03 20:00:00 +0100
