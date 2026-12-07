@@ -38,6 +38,8 @@ De enige partij die het vermelden waard is, is die van Frank. Hij speelde een ze
 
 Resultaat: 4,5 - 1,5
 
+![][foto 1]
+
 Dworp 2 en 3 gingen op bezoek bij Jurbise 1 en 2. Hun eerste ploeg had zijn drie vorige wedstrijden gewonnen en stond tweede in het klassement. Op papier een sterkere ploeg dan wij.
 Alex met wit op bord 4 speelde best een behoorlijke partij. Hij kwam een pion achter te staan, maar had toch compensatie door een vrijpion die oprukte naar d7. Gesteund door twee torens en potentieel door de witte loper op g2 zat er misschien wel wat in. Uiteindelijk was het toch zwart die het laken naar zich toetrok. 1-0 achter.
 Eric met wit op bord 2 kreeg een behoorlijke tegenstander voorgeschoteld (elo 1879). Hij kwam in een voor hem tamelijk onbekend speltype terecht, maar de tegenstander zei na de partij dat hij het behoorlijk gedaan had. Op zet 23, met voor wit nog 10 minuten op de klok en voor zwart nog 8, bood Eric remise aan. Aangenomen, de stand is nu 1,5 - 0,5 voor de tegenstander.
