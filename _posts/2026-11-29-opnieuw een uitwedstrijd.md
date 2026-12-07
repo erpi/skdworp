@@ -57,3 +57,4 @@ Binnen drie weken hopelijk beter tegen EDC 3.
 Dworp 4 wint met 2,5 - 1,5 tegen Leuven.
 Jules en Matias kwamen heel snel gewonnen te staan, waarna Nathan strategisch remise voorstelde om de twee matchpunten veilig te stellen. Torr was ambitieuzer en speelde een lange partij, maar moest jammer genoeg toch de duimen leggen na een knap offer van zijn tegenstander. Toch bedankt om te spelen, Torr, ondanks de examens.
 
+[foto 1]: {{ "/assets/images/2627/Alex en Eddy - IC R4 - 26-27.jpg" | absolute_url }}
