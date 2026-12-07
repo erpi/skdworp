@@ -20,7 +20,7 @@ stelling_zwart: Frank
 stelling_uitleg: Ongetwijfeld zou Frank elke keer de winst zien als je hem deze stelling zou voorleggen maar na 4u spel blijven er soms restbeelden in je hoofd spoken.
 stelling_oplossing: Dxg3! En wit kan de 2 vrijpionnen niet stoppen na hxg3.
 description: "opnieuw een uitwedstrijd"
-image:
+image: 'assets/images/2627/Alex en Eddy - IC R4 - 26-27.jpg'
 draft: false
 noindex: false
 pgn_viewer: false
