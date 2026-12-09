@@ -1,0 +1,101 @@
+[
+  {
+    "ronde": "ronde 1",
+    "datum": "27-09-2026",
+    "uitslagen": [
+      {"tr": "1.5", "ur": "2.5", "thuis": "551 HCC Jurbise 3", "uit": "230 Leuven Centraal 18"},
+      {"tr": "1", "ur": "3", "thuis": "278 Ixelles CC 10", "uit": "261 Gambiet Opwijk 5"},
+      {"tr": "2", "ur": "2", "thuis": "207 2 Fous d'Etterbeek 5", "uit": "952 CE Wavre 5"},
+      {"tr": "2.5", "ur": "1.5", "thuis": "239 Boitsfort 5", "uit": "228 Dworp 4"},
+      {"tr": "1", "ur": "3", "thuis": "233 DZD Halle 2", "uit": "953 Nivelles 2"}
+    ]
+  },
+  {
+    "ronde": "ronde 2",
+    "datum": "11-10-2026",
+    "uitslagen": [
+      {"tr": "1.5", "ur": "2.5", "thuis": "230 Leuven Centraal 18", "uit": "953 Nivelles 2"},
+      {"tr": "3", "ur": "1", "thuis": "228 Dworp 4", "uit": "233 DZD Halle 2"},
+      {"tr": "0.5", "ur": "3.5", "thuis": "952 CE Wavre 5", "uit": "239 Boitsfort 5"},
+      {"tr": "2.5", "ur": "1.5", "thuis": "261 Gambiet Opwijk 5", "uit": "207 2 Fous d'Etterbeek 5"},
+      {"tr": "4", "ur": "0", "thuis": "551 HCC Jurbise 3", "uit": "278 Ixelles CC 10"}
+    ]
+  },
+  {
+    "ronde": "ronde 3",
+    "datum": "15-11-2026",
+    "uitslagen": [
+      {"tr": "0", "ur": "4", "thuis": "278 Ixelles CC 10", "uit": "230 Leuven Centraal 18"},
+      {"tr": "2", "ur": "2", "thuis": "207 2 Fous d'Etterbeek 5", "uit": "551 HCC Jurbise 3"},
+      {"tr": "2.5", "ur": "1.5", "thuis": "239 Boitsfort 5", "uit": "261 Gambiet Opwijk 5"},
+      {"tr": "3", "ur": "1", "thuis": "233 DZD Halle 2", "uit": "952 CE Wavre 5"},
+      {"tr": "2.5", "ur": "1.5", "thuis": "953 Nivelles 2", "uit": "228 Dworp 4"}
+    ]
+  },
+  {
+    "ronde": "ronde 4",
+    "datum": "29-11-2026",
+    "uitslagen": [
+      {"tr": "1.5", "ur": "2.5", "thuis": "230 Leuven Centraal 18", "uit": "228 Dworp 4"},
+      {"tr": "1", "ur": "3", "thuis": "952 CE Wavre 5", "uit": "953 Nivelles 2"},
+      {"tr": "1", "ur": "3", "thuis": "261 Gambiet Opwijk 5", "uit": "233 DZD Halle 2"},
+      {"tr": "1", "ur": "3", "thuis": "551 HCC Jurbise 3", "uit": "239 Boitsfort 5"},
+      {"tr": "0", "ur": "4", "thuis": "278 Ixelles CC 10", "uit": "207 2 Fous d'Etterbeek 5"}
+    ]
+  },
+  {
+    "ronde": "ronde 5",
+    "datum": "20-12-2026",
+    "uitslagen": [
+      {"tr": "", "ur": "", "thuis": "207 2 Fous d'Etterbeek 5", "uit": "230 Leuven Centraal 18"},
+      {"tr": "", "ur": "", "thuis": "239 Boitsfort 5", "uit": "278 Ixelles CC 10"},
+      {"tr": "", "ur": "", "thuis": "233 DZD Halle 2", "uit": "551 HCC Jurbise 3"},
+      {"tr": "", "ur": "", "thuis": "953 Nivelles 2", "uit": "261 Gambiet Opwijk 5"},
+      {"tr": "", "ur": "", "thuis": "228 Dworp 4", "uit": "952 CE Wavre 5"}
+    ]
+  },
+  {
+    "ronde": "ronde 6",
+    "datum": "31-01-2027",
+    "uitslagen": [
+      {"tr": "", "ur": "", "thuis": "230 Leuven Centraal 18", "uit": "952 CE Wavre 5"},
+      {"tr": "", "ur": "", "thuis": "261 Gambiet Opwijk 5", "uit": "228 Dworp 4"},
+      {"tr": "", "ur": "", "thuis": "551 HCC Jurbise 3", "uit": "953 Nivelles 2"},
+      {"tr": "", "ur": "", "thuis": "278 Ixelles CC 10", "uit": "233 DZD Halle 2"},
+      {"tr": "", "ur": "", "thuis": "207 2 Fous d'Etterbeek 5", "uit": "239 Boitsfort 5"}
+    ]
+  },
+  {
+    "ronde": "ronde 7",
+    "datum": "14-02-2027",
+    "uitslagen": [
+      {"tr": "", "ur": "", "thuis": "239 Boitsfort 5", "uit": "230 Leuven Centraal 18"},
+      {"tr": "", "ur": "", "thuis": "233 DZD Halle 2", "uit": "207 2 Fous d'Etterbeek 5"},
+      {"tr": "", "ur": "", "thuis": "953 Nivelles 2", "uit": "278 Ixelles CC 10"},
+      {"tr": "", "ur": "", "thuis": "228 Dworp 4", "uit": "551 HCC Jurbise 3"},
+      {"tr": "", "ur": "", "thuis": "952 CE Wavre 5", "uit": "261 Gambiet Opwijk 5"}
+    ]
+  },
+  {
+    "ronde": "ronde 8",
+    "datum": "07-03-2027",
+    "uitslagen": [
+      {"tr": "", "ur": "", "thuis": "230 Leuven Centraal 18", "uit": "261 Gambiet Opwijk 5"},
+      {"tr": "", "ur": "", "thuis": "551 HCC Jurbise 3", "uit": "952 CE Wavre 5"},
+      {"tr": "", "ur": "", "thuis": "278 Ixelles CC 10", "uit": "228 Dworp 4"},
+      {"tr": "", "ur": "", "thuis": "207 2 Fous d'Etterbeek 5", "uit": "953 Nivelles 2"},
+      {"tr": "", "ur": "", "thuis": "239 Boitsfort 5", "uit": "233 DZD Halle 2"}
+    ]
+  },
+  {
+    "ronde": "ronde 9",
+    "datum": "21-03-2027",
+    "uitslagen": [
+      {"tr": "", "ur": "", "thuis": "233 DZD Halle 2", "uit": "230 Leuven Centraal 18"},
+      {"tr": "", "ur": "", "thuis": "953 Nivelles 2", "uit": "239 Boitsfort 5"},
+      {"tr": "", "ur": "", "thuis": "228 Dworp 4", "uit": "207 2 Fous d'Etterbeek 5"},
+      {"tr": "", "ur": "", "thuis": "952 CE Wavre 5", "uit": "278 Ixelles CC 10"},
+      {"tr": "", "ur": "", "thuis": "261 Gambiet Opwijk 5", "uit": "551 HCC Jurbise 3"}
+    ]
+  }
+]
