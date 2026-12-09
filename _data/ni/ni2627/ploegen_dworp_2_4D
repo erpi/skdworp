@@ -1,0 +1,134 @@
+[
+  {
+    "ronde": "ronde 1",
+    "datum": "27-09-2026",
+    "uitslagen": [
+      {"tr": "1", "ur": "3", "thuis": "501 CREC Charleroi 2", "uit": "551 HCC Jurbise 1"},
+      {"tr": "2.5", "ur": "1.5", "thuis": "278 Ixelles CC 5", "uit": "525 CELB Anderlues 2"},
+      {"tr": "3", "ur": "1", "thuis": "901 Namur Echecs 3", "uit": "514 MCC 2"},
+      {"tr": "2.5", "ur": "1.5", "thuis": "901 Namur Echecs 4", "uit": "511 EDC 1"},
+      {"tr": "1.5", "ur": "2.5", "thuis": "239 Boitsfort 4", "uit": "228 Dworp 2"},
+      {"tr": "2.5", "ur": "1.5", "thuis": "902 CES 2", "uit": "548 Caissa Europe 4"}
+    ]
+  },
+  {
+    "ronde": "ronde 2",
+    "datum": "11-10-2026",
+    "uitslagen": [
+      {"tr": "2.5", "ur": "1.5", "thuis": "551 HCC Jurbise 1", "uit": "548 Caissa Europe 4"},
+      {"tr": "2.5", "ur": "1.5", "thuis": "228 Dworp 2", "uit": "902 CES 2"},
+      {"tr": "1.5", "ur": "2.5", "thuis": "511 EDC 1", "uit": "239 Boitsfort 4"},
+      {"tr": "3.5", "ur": "0.5", "thuis": "514 MCC 2", "uit": "901 Namur Echecs 4"},
+      {"tr": "1.5", "ur": "2.5", "thuis": "525 CELB Anderlues 2", "uit": "901 Namur Echecs 3"},
+      {"tr": "1.5", "ur": "2.5", "thuis": "501 CREC Charleroi 2", "uit": "278 Ixelles CC 5"}
+    ]
+  },
+  {
+    "ronde": "ronde 3",
+    "datum": "15-11-2026",
+    "uitslagen": [
+      {"tr": "0.5", "ur": "3.5", "thuis": "278 Ixelles CC 5", "uit": "551 HCC Jurbise 1"},
+      {"tr": "4", "ur": "0", "thuis": "901 Namur Echecs 3", "uit": "501 CREC Charleroi 2"},
+      {"tr": "1", "ur": "3", "thuis": "901 Namur Echecs 4", "uit": "525 CELB Anderlues 2"},
+      {"tr": "4", "ur": "0", "thuis": "239 Boitsfort 4", "uit": "514 MCC 2"},
+      {"tr": "2", "ur": "2", "thuis": "902 CES 2", "uit": "511 EDC 1"},
+      {"tr": "3", "ur": "1", "thuis": "548 Caissa Europe 4", "uit": "228 Dworp 2"}
+    ]
+  },
+  {
+    "ronde": "ronde 4",
+    "datum": "29-11-2026",
+    "uitslagen": [
+      {"tr": "3.5", "ur": "0.5", "thuis": "551 HCC Jurbise 1", "uit": "228 Dworp 2"},
+      {"tr": "1.5", "ur": "2.5", "thuis": "511 EDC 1", "uit": "548 Caissa Europe 4"},
+      {"tr": "2", "ur": "2", "thuis": "514 MCC 2", "uit": "902 CES 2"},
+      {"tr": "2", "ur": "2", "thuis": "525 CELB Anderlues 2", "uit": "239 Boitsfort 4"},
+      {"tr": "3", "ur": "1", "thuis": "501 CREC Charleroi 2", "uit": "901 Namur Echecs 4"},
+      {"tr": "1", "ur": "3", "thuis": "278 Ixelles CC 5", "uit": "901 Namur Echecs 3"}
+    ]
+  },
+  {
+    "ronde": "ronde 5",
+    "datum": "20-12-2026",
+    "uitslagen": [
+      {"tr": "", "ur": "", "thuis": "901 Namur Echecs 3", "uit": "551 HCC Jurbise 1"},
+      {"tr": "", "ur": "", "thuis": "901 Namur Echecs 4", "uit": "278 Ixelles CC 5"},
+      {"tr": "", "ur": "", "thuis": "239 Boitsfort 4", "uit": "501 CREC Charleroi 2"},
+      {"tr": "", "ur": "", "thuis": "902 CES 2", "uit": "525 CELB Anderlues 2"},
+      {"tr": "", "ur": "", "thuis": "548 Caissa Europe 4", "uit": "514 MCC 2"},
+      {"tr": "", "ur": "", "thuis": "228 Dworp 2", "uit": "511 EDC 1"}
+    ]
+  },
+  {
+    "ronde": "ronde 6",
+    "datum": "31-01-2027",
+    "uitslagen": [
+      {"tr": "", "ur": "", "thuis": "551 HCC Jurbise 1", "uit": "511 EDC 1"},
+      {"tr": "", "ur": "", "thuis": "514 MCC 2", "uit": "228 Dworp 2"},
+      {"tr": "", "ur": "", "thuis": "525 CELB Anderlues 2", "uit": "548 Caissa Europe 4"},
+      {"tr": "", "ur": "", "thuis": "501 CREC Charleroi 2", "uit": "902 CES 2"},
+      {"tr": "", "ur": "", "thuis": "278 Ixelles CC 5", "uit": "239 Boitsfort 4"},
+      {"tr": "", "ur": "", "thuis": "901 Namur Echecs 3", "uit": "901 Namur Echecs 4"}
+    ]
+  },
+  {
+    "ronde": "ronde 7",
+    "datum": "14-02-2027",
+    "uitslagen": [
+      {"tr": "", "ur": "", "thuis": "901 Namur Echecs 4", "uit": "551 HCC Jurbise 1"},
+      {"tr": "", "ur": "", "thuis": "239 Boitsfort 4", "uit": "901 Namur Echecs 3"},
+      {"tr": "", "ur": "", "thuis": "902 CES 2", "uit": "278 Ixelles CC 5"},
+      {"tr": "", "ur": "", "thuis": "548 Caissa Europe 4", "uit": "501 CREC Charleroi 2"},
+      {"tr": "", "ur": "", "thuis": "228 Dworp 2", "uit": "525 CELB Anderlues 2"},
+      {"tr": "", "ur": "", "thuis": "511 EDC 1", "uit": "514 MCC 2"}
+    ]
+  },
+  {
+    "ronde": "ronde 8",
+    "datum": "07-03-2027",
+    "uitslagen": [
+      {"tr": "", "ur": "", "thuis": "551 HCC Jurbise 1", "uit": "514 MCC 2"},
+      {"tr": "", "ur": "", "thuis": "525 CELB Anderlues 2", "uit": "511 EDC 1"},
+      {"tr": "", "ur": "", "thuis": "501 CREC Charleroi 2", "uit": "228 Dworp 2"},
+      {"tr": "", "ur": "", "thuis": "278 Ixelles CC 5", "uit": "548 Caissa Europe 4"},
+      {"tr": "", "ur": "", "thuis": "901 Namur Echecs 3", "uit": "902 CES 2"},
+      {"tr": "", "ur": "", "thuis": "901 Namur Echecs 4", "uit": "239 Boitsfort 4"}
+    ]
+  },
+  {
+    "ronde": "ronde 9",
+    "datum": "21-03-2027",
+    "uitslagen": [
+      {"tr": "", "ur": "", "thuis": "239 Boitsfort 4", "uit": "551 HCC Jurbise 1"},
+      {"tr": "", "ur": "", "thuis": "902 CES 2", "uit": "901 Namur Echecs 4"},
+      {"tr": "", "ur": "", "thuis": "548 Caissa Europe 4", "uit": "901 Namur Echecs 3"},
+      {"tr": "", "ur": "", "thuis": "228 Dworp 2", "uit": "278 Ixelles CC 5"},
+      {"tr": "", "ur": "", "thuis": "511 EDC 1", "uit": "501 CREC Charleroi 2"},
+      {"tr": "", "ur": "", "thuis": "514 MCC 2", "uit": "525 CELB Anderlues 2"}
+    ]
+  },
+  {
+    "ronde": "ronde 10",
+    "datum": "11-04-2027",
+    "uitslagen": [
+      {"tr": "", "ur": "", "thuis": "551 HCC Jurbise 1", "uit": "525 CELB Anderlues 2"},
+      {"tr": "", "ur": "", "thuis": "501 CREC Charleroi 2", "uit": "514 MCC 2"},
+      {"tr": "", "ur": "", "thuis": "278 Ixelles CC 5", "uit": "511 EDC 1"},
+      {"tr": "", "ur": "", "thuis": "901 Namur Echecs 3", "uit": "228 Dworp 2"},
+      {"tr": "", "ur": "", "thuis": "901 Namur Echecs 4", "uit": "548 Caissa Europe 4"},
+      {"tr": "", "ur": "", "thuis": "239 Boitsfort 4", "uit": "902 CES 2"}
+    ]
+  },
+  {
+    "ronde": "ronde 11",
+    "datum": "18-04-2027",
+    "uitslagen": [
+      {"tr": "", "ur": "", "thuis": "902 CES 2", "uit": "551 HCC Jurbise 1"},
+      {"tr": "", "ur": "", "thuis": "548 Caissa Europe 4", "uit": "239 Boitsfort 4"},
+      {"tr": "", "ur": "", "thuis": "228 Dworp 2", "uit": "901 Namur Echecs 4"},
+      {"tr": "", "ur": "", "thuis": "511 EDC 1", "uit": "901 Namur Echecs 3"},
+      {"tr": "", "ur": "", "thuis": "514 MCC 2", "uit": "278 Ixelles CC 5"},
+      {"tr": "", "ur": "", "thuis": "525 CELB Anderlues 2", "uit": "501 CREC Charleroi 2"}
+    ]
+  }
+]
