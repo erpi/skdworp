@@ -1,0 +1,8 @@
+Nr,Naam,1,2,3,4,5,6,7,Totaal,Plaats,Percentage
+1,Pascal Dekoster,X,2,1,2,2,2,2,11.0,1,91.7%
+2,Serge Vanderwaeren,0,X,2,1.5,1.5,2,2,9.0,2,75.0%
+3,Ruben Degraeve,1,0,X,2,2,2,1.5,8.5,3,70.8%
+4,Peter De Bosscher,0,0.5,0,X,1,2,2,5.5,4,45.8%
+5,Dries Vreven,0,0.5,0,1,X,2,1,4.5,5,37.5%
+6,Alexandre Vonck,0,0,0,0,0,X,2,2.0,6,16.7%
+7,Matias Morre,0,0,0.5,0,1,0,X,1.5,7,12.5%
