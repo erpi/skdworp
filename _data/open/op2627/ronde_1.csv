@@ -1,11 +1,31 @@
-Nr,Naam,1,2,3,4,5,6,7,8,9,10,Totaal,Plaats,Percentage
-1,Diederik Lot,X,,1,1,1,0.5,,,1,,4.5,1,90.0%
-2,Torr Van Lerberghe,,X,0,1,,1,,1,0.5,,3.5,2,70.0%
-3,Serge Vanderwaeren,0,1,X,0,1,,,,1,,3.0,3,60.0%
-4,Pascal Dekoster,0,0,1,X,,1,1,,,,3.0,,60.0%
-5,Peter De Bosscher,0,,0,,X,,0.5,1,,1,2.5,5,50.0%
-6,Eddy Pletinckx,0.5,0,,0,,X,,1,,0.5,2.0,6,40.0%
-7,Dries Vreven,,,,0,0.5,,X,0.5,1,0,2.0,,40.0%
-8,Alexandre Vonck,,0,,,0,0,0.5,X,,1,1.5,8,30.0%
-9,Matias Morre,0,0.5,0,,,,0,,X,1,1.5,,30.0%
-10,Nathan Lot,,,,,0,0.5,1,0,0,X,1.5,,30.0%
+wit,zwart,wr,zr
+partij 1,,,
+Eddy Pletinckx,Diederik Lot,0.5,0.5
+Torr Van Lerberghe,Alexandre Vonck,1,0
+Serge Vanderwaeren,Peter De Bosscher,1,0
+Pascal Dekoster,Dries Vreven,1,0
+Matias Morre,Nathan Lot,1,0
+partij 2,,,
+Diederik Lot,Peter De Bosscher,1,0
+Torr Van Lerberghe,Matias Morre,0.5,0.5
+Pascal Dekoster,Serge Vanderwaeren,1,0
+Alexandre Vonck,Eddy Pletinckx,0,1
+Dries Vreven,Nathan Lot,0,1
+partij 3,,,
+Matias Morre,Diederik Lot,0,1
+Serge Vanderwaeren,Torr Van Lerberghe,1,0
+Eddy Pletinckx,Pascal Dekoster,0,1
+Peter De Bosscher,Dries Vreven,0.5,0.5
+Nathan Lot,Alexandre Vonck,0,1
+partij 4,,,
+Diederik Lot,Pascal Dekoster,1,0
+Torr Van Lerberghe,Eddy Pletinckx,1,0
+Matias Morre,Serge Vanderwaeren,0,1
+Nathan Lot,Peter De Bosscher,0,1
+Alexandre Vonck,Dries Vreven,0.5,0.5
+partij 5,,,
+Serge Vanderwaeren,Diederik Lot,0,1
+Pascal Dekoster,Torr Van Lerberghe,0,1
+Peter De Bosscher,Alexandre Vonck,1,0
+Eddy Pletinckx,Nathan Lot,0.5,0.5
+Dries Vreven,Matias Morre,1,0
