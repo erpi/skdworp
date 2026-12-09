@@ -1,0 +1,134 @@
+[
+  {
+    "ronde": "ronde 1",
+    "datum": "27-09-2026",
+    "uitslagen": [
+      {"tr": "2", "ur": "2", "thuis": "518 Soignies 1", "uit": "551 HCC Jurbise 2"},
+      {"tr": "3", "ur": "1", "thuis": "278 Ixelles CC 8", "uit": "525 CELB Anderlues 4"},
+      {"tr": "3", "ur": "1", "thuis": "230 Leuven Centraal 11", "uit": "418 VPTD Geraardsbergen 2"},
+      {"tr": "2", "ur": "2", "thuis": "541 Leuze-En-Hainaut 4", "uit": "511 EDC 3"},
+      {"tr": "3.5", "ur": "0.5", "thuis": "909 Philippeville 2", "uit": "228 Dworp 3"},
+      {"tr": "0.5", "ur": "3.5", "thuis": "549 Saint-Ghislain 2", "uit": "953 Nivelles 1"}
+    ]
+  },
+  {
+    "ronde": "ronde 2",
+    "datum": "11-10-2026",
+    "uitslagen": [
+      {"tr": "2", "ur": "2", "thuis": "551 HCC Jurbise 2", "uit": "953 Nivelles 1"},
+      {"tr": "1", "ur": "3", "thuis": "228 Dworp 3", "uit": "549 Saint-Ghislain 2"},
+      {"tr": "0", "ur": "4", "thuis": "511 EDC 3", "uit": "909 Philippeville 2"},
+      {"tr": "3.5", "ur": "0.5", "thuis": "418 VPTD Geraardsbergen 2", "uit": "541 Leuze-En-Hainaut 4"},
+      {"tr": "0.5", "ur": "3.5", "thuis": "525 CELB Anderlues 4", "uit": "230 Leuven Centraal 11"},
+      {"tr": "0.5", "ur": "3.5", "thuis": "518 Soignies 1", "uit": "278 Ixelles CC 8"}
+    ]
+  },
+  {
+    "ronde": "ronde 3",
+    "datum": "15-11-2026",
+    "uitslagen": [
+      {"tr": "3", "ur": "1", "thuis": "278 Ixelles CC 8", "uit": "551 HCC Jurbise 2"},
+      {"tr": "3.5", "ur": "0.5", "thuis": "230 Leuven Centraal 11", "uit": "518 Soignies 1"},
+      {"tr": "4", "ur": "0", "thuis": "541 Leuze-En-Hainaut 4", "uit": "525 CELB Anderlues 4"},
+      {"tr": "2.5", "ur": "1.5", "thuis": "909 Philippeville 2", "uit": "418 VPTD Geraardsbergen 2"},
+      {"tr": "2.5", "ur": "1.5", "thuis": "549 Saint-Ghislain 2", "uit": "511 EDC 3"},
+      {"tr": "3", "ur": "1", "thuis": "953 Nivelles 1", "uit": "228 Dworp 3"}
+    ]
+  },
+  {
+    "ronde": "ronde 4",
+    "datum": "29-11-2026",
+    "uitslagen": [
+      {"tr": "2", "ur": "2", "thuis": "551 HCC Jurbise 2", "uit": "228 Dworp 3"},
+      {"tr": "0", "ur": "4", "thuis": "511 EDC 3", "uit": "953 Nivelles 1"},
+      {"tr": "1.5", "ur": "2.5", "thuis": "418 VPTD Geraardsbergen 2", "uit": "549 Saint-Ghislain 2"},
+      {"tr": "1", "ur": "3", "thuis": "525 CELB Anderlues 4", "uit": "909 Philippeville 2"},
+      {"tr": "2", "ur": "2", "thuis": "518 Soignies 1", "uit": "541 Leuze-En-Hainaut 4"},
+      {"tr": "0.5", "ur": "3.5", "thuis": "278 Ixelles CC 8", "uit": "230 Leuven Centraal 11"}
+    ]
+  },
+  {
+    "ronde": "ronde 5",
+    "datum": "20-12-2026",
+    "uitslagen": [
+      {"tr": "", "ur": "", "thuis": "230 Leuven Centraal 11", "uit": "551 HCC Jurbise 2"},
+      {"tr": "", "ur": "", "thuis": "541 Leuze-En-Hainaut 4", "uit": "278 Ixelles CC 8"},
+      {"tr": "", "ur": "", "thuis": "909 Philippeville 2", "uit": "518 Soignies 1"},
+      {"tr": "", "ur": "", "thuis": "549 Saint-Ghislain 2", "uit": "525 CELB Anderlues 4"},
+      {"tr": "", "ur": "", "thuis": "953 Nivelles 1", "uit": "418 VPTD Geraardsbergen 2"},
+      {"tr": "", "ur": "", "thuis": "228 Dworp 3", "uit": "511 EDC 3"}
+    ]
+  },
+  {
+    "ronde": "ronde 6",
+    "datum": "31-01-2027",
+    "uitslagen": [
+      {"tr": "", "ur": "", "thuis": "551 HCC Jurbise 2", "uit": "511 EDC 3"},
+      {"tr": "", "ur": "", "thuis": "418 VPTD Geraardsbergen 2", "uit": "228 Dworp 3"},
+      {"tr": "", "ur": "", "thuis": "525 CELB Anderlues 4", "uit": "953 Nivelles 1"},
+      {"tr": "", "ur": "", "thuis": "518 Soignies 1", "uit": "549 Saint-Ghislain 2"},
+      {"tr": "", "ur": "", "thuis": "278 Ixelles CC 8", "uit": "909 Philippeville 2"},
+      {"tr": "", "ur": "", "thuis": "230 Leuven Centraal 11", "uit": "541 Leuze-En-Hainaut 4"}
+    ]
+  },
+  {
+    "ronde": "ronde 7",
+    "datum": "14-02-2027",
+    "uitslagen": [
+      {"tr": "", "ur": "", "thuis": "541 Leuze-En-Hainaut 4", "uit": "551 HCC Jurbise 2"},
+      {"tr": "", "ur": "", "thuis": "909 Philippeville 2", "uit": "230 Leuven Centraal 11"},
+      {"tr": "", "ur": "", "thuis": "549 Saint-Ghislain 2", "uit": "278 Ixelles CC 8"},
+      {"tr": "", "ur": "", "thuis": "953 Nivelles 1", "uit": "518 Soignies 1"},
+      {"tr": "", "ur": "", "thuis": "228 Dworp 3", "uit": "525 CELB Anderlues 4"},
+      {"tr": "", "ur": "", "thuis": "511 EDC 3", "uit": "418 VPTD Geraardsbergen 2"}
+    ]
+  },
+  {
+    "ronde": "ronde 8",
+    "datum": "07-03-2027",
+    "uitslagen": [
+      {"tr": "", "ur": "", "thuis": "551 HCC Jurbise 2", "uit": "418 VPTD Geraardsbergen 2"},
+      {"tr": "", "ur": "", "thuis": "525 CELB Anderlues 4", "uit": "511 EDC 3"},
+      {"tr": "", "ur": "", "thuis": "518 Soignies 1", "uit": "228 Dworp 3"},
+      {"tr": "", "ur": "", "thuis": "278 Ixelles CC 8", "uit": "953 Nivelles 1"},
+      {"tr": "", "ur": "", "thuis": "230 Leuven Centraal 11", "uit": "549 Saint-Ghislain 2"},
+      {"tr": "", "ur": "", "thuis": "541 Leuze-En-Hainaut 4", "uit": "909 Philippeville 2"}
+    ]
+  },
+  {
+    "ronde": "ronde 9",
+    "datum": "21-03-2027",
+    "uitslagen": [
+      {"tr": "", "ur": "", "thuis": "909 Philippeville 2", "uit": "551 HCC Jurbise 2"},
+      {"tr": "", "ur": "", "thuis": "549 Saint-Ghislain 2", "uit": "541 Leuze-En-Hainaut 4"},
+      {"tr": "", "ur": "", "thuis": "953 Nivelles 1", "uit": "230 Leuven Centraal 11"},
+      {"tr": "", "ur": "", "thuis": "228 Dworp 3", "uit": "278 Ixelles CC 8"},
+      {"tr": "", "ur": "", "thuis": "511 EDC 3", "uit": "518 Soignies 1"},
+      {"tr": "", "ur": "", "thuis": "418 VPTD Geraardsbergen 2", "uit": "525 CELB Anderlues 4"}
+    ]
+  },
+  {
+    "ronde": "ronde 10",
+    "datum": "11-04-2027",
+    "uitslagen": [
+      {"tr": "", "ur": "", "thuis": "551 HCC Jurbise 2", "uit": "525 CELB Anderlues 4"},
+      {"tr": "", "ur": "", "thuis": "518 Soignies 1", "uit": "418 VPTD Geraardsbergen 2"},
+      {"tr": "", "ur": "", "thuis": "278 Ixelles CC 8", "uit": "511 EDC 3"},
+      {"tr": "", "ur": "", "thuis": "230 Leuven Centraal 11", "uit": "228 Dworp 3"},
+      {"tr": "", "ur": "", "thuis": "541 Leuze-En-Hainaut 4", "uit": "953 Nivelles 1"},
+      {"tr": "", "ur": "", "thuis": "909 Philippeville 2", "uit": "549 Saint-Ghislain 2"}
+    ]
+  },
+  {
+    "ronde": "ronde 11",
+    "datum": "18-04-2027",
+    "uitslagen": [
+      {"tr": "", "ur": "", "thuis": "549 Saint-Ghislain 2", "uit": "551 HCC Jurbise 2"},
+      {"tr": "", "ur": "", "thuis": "953 Nivelles 1", "uit": "909 Philippeville 2"},
+      {"tr": "", "ur": "", "thuis": "228 Dworp 3", "uit": "541 Leuze-En-Hainaut 4"},
+      {"tr": "", "ur": "", "thuis": "511 EDC 3", "uit": "230 Leuven Centraal 11"},
+      {"tr": "", "ur": "", "thuis": "418 VPTD Geraardsbergen 2", "uit": "278 Ixelles CC 8"},
+      {"tr": "", "ur": "", "thuis": "525 CELB Anderlues 4", "uit": "518 Soignies 1"}
+    ]
+  }
+]
