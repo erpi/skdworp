@@ -1,1 +1,135 @@
+[
+  {
+    "ronde": "ronde 1",
+    "datum": "27-09-2026",
+    "uitslagen": [
+      {"tr": "1", "ur": "5", "thuis": "109 Borgerhout 4", "uit": "548 Caissa Europe 2"},
+      {"tr": "3", "ur": "3", "thuis": "278 Ixelles CC 3", "uit": "525 CELB Anderlues 1"},
+      {"tr": "1.5", "ur": "4.5", "thuis": "521 Tournai 1", "uit": "201 CREB Bruxelles 1"},
+      {"tr": "6", "ur": "0", "thuis": "541 Leuze-En-Hainaut 1", "uit": "961 Braine Echecs 1"},
+      {"tr": "4.5", "ur": "1.5", "thuis": "239 Boitsfort 2", "uit": "228 Dworp 1"},
+      {"tr": "1.5", "ur": "4.5", "thuis": "902 CES 1", "uit": "548 Caissa Europe 1"}
+    ]
+  },
+  {
+    "ronde": "ronde 2",
+    "datum": "11-10-2026",
+    "uitslagen": [
+      {"tr": "4", "ur": "2", "thuis": "548 Caissa Europe 2", "uit": "548 Caissa Europe 1"},
+      {"tr": "2.5", "ur": "3.5", "thuis": "228 Dworp 1", "uit": "902 CES 1"},
+      {"tr": "0.5", "ur": "5.5", "thuis": "961 Braine Echecs 1", "uit": "239 Boitsfort 2"},
+      {"tr": "2", "ur": "4", "thuis": "201 CREB Bruxelles 1", "uit": "541 Leuze-En-Hainaut 1"},
+      {"tr": "4.5", "ur": "1.5", "thuis": "525 CELB Anderlues 1", "uit": "521 Tournai 1"},
+      {"tr": "2", "ur": "4", "thuis": "109 Borgerhout 4", "uit": "278 Ixelles CC 3"}
+    ]
+  },
+  {
+    "ronde": "ronde 3",
+    "datum": "15-11-2026",
+    "uitslagen": [
+      {"tr": "2", "ur": "4", "thuis": "278 Ixelles CC 3", "uit": "548 Caissa Europe 2"},
+      {"tr": "5", "ur": "1", "thuis": "521 Tournai 1", "uit": "109 Borgerhout 4"},
+      {"tr": "3.5", "ur": "2.5", "thuis": "541 Leuze-En-Hainaut 1", "uit": "525 CELB Anderlues 1"},
+      {"tr": "4.5", "ur": "1.5", "thuis": "239 Boitsfort 2", "uit": "201 CREB Bruxelles 1"},
+      {"tr": "3.5", "ur": "2.5", "thuis": "902 CES 1", "uit": "961 Braine Echecs 1"},
+      {"tr": "5", "ur": "1", "thuis": "548 Caissa Europe 1", "uit": "228 Dworp 1"}
+    ]
+  },
+  {
+    "ronde": "ronde 4",
+    "datum": "29-11-2026",
+    "uitslagen": [
+      {"tr": "4.5", "ur": "1.5", "thuis": "548 Caissa Europe 2", "uit": "228 Dworp 1"},
+      {"tr": "1", "ur": "5", "thuis": "961 Braine Echecs 1", "uit": "548 Caissa Europe 1"},
+      {"tr": "5.5", "ur": "0.5", "thuis": "201 CREB Bruxelles 1", "uit": "902 CES 1"},
+      {"tr": "2.5", "ur": "3.5", "thuis": "525 CELB Anderlues 1", "uit": "239 Boitsfort 2"},
+      {"tr": "2", "ur": "4", "thuis": "109 Borgerhout 4", "uit": "541 Leuze-En-Hainaut 1"},
+      {"tr": "5.5", "ur": "0.5", "thuis": "278 Ixelles CC 3", "uit": "521 Tournai 1"}
+    ]
+  },
+  {
+    "ronde": "ronde 5",
+    "datum": "20-12-2026",
+    "uitslagen": [
+      {"tr": "", "ur": "", "thuis": "521 Tournai 1", "uit": "548 Caissa Europe 2"},
+      {"tr": "", "ur": "", "thuis": "541 Leuze-En-Hainaut 1", "uit": "278 Ixelles CC 3"},
+      {"tr": "", "ur": "", "thuis": "239 Boitsfort 2", "uit": "109 Borgerhout 4"},
+      {"tr": "", "ur": "", "thuis": "902 CES 1", "uit": "525 CELB Anderlues 1"},
+      {"tr": "", "ur": "", "thuis": "548 Caissa Europe 1", "uit": "201 CREB Bruxelles 1"},
+      {"tr": "", "ur": "", "thuis": "228 Dworp 1", "uit": "961 Braine Echecs 1"}
+    ]
+  },
+  {
+    "ronde": "ronde 6",
+    "datum": "31-01-2027",
+    "uitslagen": [
+      {"tr": "", "ur": "", "thuis": "548 Caissa Europe 2", "uit": "961 Braine Echecs 1"},
+      {"tr": "", "ur": "", "thuis": "201 CREB Bruxelles 1", "uit": "228 Dworp 1"},
+      {"tr": "", "ur": "", "thuis": "525 CELB Anderlues 1", "uit": "548 Caissa Europe 1"},
+      {"tr": "", "ur": "", "thuis": "109 Borgerhout 4", "uit": "902 CES 1"},
+      {"tr": "", "ur": "", "thuis": "278 Ixelles CC 3", "uit": "239 Boitsfort 2"},
+      {"tr": "", "ur": "", "thuis": "521 Tournai 1", "uit": "541 Leuze-En-Hainaut 1"}
+    ]
+  },
+  {
+    "ronde": "ronde 7",
+    "datum": "14-02-2027",
+    "uitslagen": [
+      {"tr": "", "ur": "", "thuis": "541 Leuze-En-Hainaut 1", "uit": "548 Caissa Europe 2"},
+      {"tr": "", "ur": "", "thuis": "239 Boitsfort 2", "uit": "521 Tournai 1"},
+      {"tr": "", "ur": "", "thuis": "902 CES 1", "uit": "278 Ixelles CC 3"},
+      {"tr": "", "ur": "", "thuis": "548 Caissa Europe 1", "uit": "109 Borgerhout 4"},
+      {"tr": "", "ur": "", "thuis": "228 Dworp 1", "uit": "525 CELB Anderlues 1"},
+      {"tr": "", "ur": "", "thuis": "961 Braine Echecs 1", "uit": "201 CREB Bruxelles 1"}
+    ]
+  },
+  {
+    "ronde": "ronde 8",
+    "datum": "07-03-2027",
+    "uitslagen": [
+      {"tr": "", "ur": "", "thuis": "548 Caissa Europe 2", "uit": "201 CREB Bruxelles 1"},
+      {"tr": "", "ur": "", "thuis": "525 CELB Anderlues 1", "uit": "961 Braine Echecs 1"},
+      {"tr": "", "ur": "", "thuis": "109 Borgerhout 4", "uit": "228 Dworp 1"},
+      {"tr": "", "ur": "", "thuis": "278 Ixelles CC 3", "uit": "548 Caissa Europe 1"},
+      {"tr": "", "ur": "", "thuis": "521 Tournai 1", "uit": "902 CES 1"},
+      {"tr": "", "ur": "", "thuis": "541 Leuze-En-Hainaut 1", "uit": "239 Boitsfort 2"}
+    ]
+  },
+  {
+    "ronde": "ronde 9",
+    "datum": "21-03-2027",
+    "uitslagen": [
+      {"tr": "", "ur": "", "thuis": "239 Boitsfort 2", "uit": "548 Caissa Europe 2"},
+      {"tr": "", "ur": "", "thuis": "902 CES 1", "uit": "541 Leuze-En-Hainaut 1"},
+      {"tr": "", "ur": "", "thuis": "548 Caissa Europe 1", "uit": "521 Tournai 1"},
+      {"tr": "", "ur": "", "thuis": "228 Dworp 1", "uit": "278 Ixelles CC 3"},
+      {"tr": "", "ur": "", "thuis": "961 Braine Echecs 1", "uit": "109 Borgerhout 4"},
+      {"tr": "", "ur": "", "thuis": "201 CREB Bruxelles 1", "uit": "525 CELB Anderlues 1"}
+    ]
+  },
+  {
+    "ronde": "ronde 10",
+    "datum": "11-04-2027",
+    "uitslagen": [
+      {"tr": "", "ur": "", "thuis": "548 Caissa Europe 2", "uit": "525 CELB Anderlues 1"},
+      {"tr": "", "ur": "", "thuis": "109 Borgerhout 4", "uit": "201 CREB Bruxelles 1"},
+      {"tr": "", "ur": "", "thuis": "278 Ixelles CC 3", "uit": "961 Braine Echecs 1"},
+      {"tr": "", "ur": "", "thuis": "521 Tournai 1", "uit": "228 Dworp 1"},
+      {"tr": "", "ur": "", "thuis": "541 Leuze-En-Hainaut 1", "uit": "548 Caissa Europe 1"},
+      {"tr": "", "ur": "", "thuis": "239 Boitsfort 2", "uit": "902 CES 1"}
+    ]
+  },
+  {
+    "ronde": "ronde 11",
+    "datum": "18-04-2027",
+    "uitslagen": [
+      {"tr": "", "ur": "", "thuis": "902 CES 1", "uit": "548 Caissa Europe 2"},
+      {"tr": "", "ur": "", "thuis": "548 Caissa Europe 1", "uit": "239 Boitsfort 2"},
+      {"tr": "", "ur": "", "thuis": "228 Dworp 1", "uit": "541 Leuze-En-Hainaut 1"},
+      {"tr": "", "ur": "", "thuis": "961 Braine Echecs 1", "uit": "521 Tournai 1"},
+      {"tr": "", "ur": "", "thuis": "201 CREB Bruxelles 1", "uit": "278 Ixelles CC 3"},
+      {"tr": "", "ur": "", "thuis": "525 CELB Anderlues 1", "uit": "109 Borgerhout 4"}
+    ]
+  }
+]
 
