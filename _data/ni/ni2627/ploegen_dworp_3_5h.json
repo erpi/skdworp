@@ -51,12 +51,12 @@
     "ronde": "ronde 5",
     "datum": "20-12-2026",
     "uitslagen": [
-      {"tr": "", "ur": "", "thuis": "230 Leuven Centraal 11", "uit": "551 HCC Jurbise 2"},
-      {"tr": "", "ur": "", "thuis": "541 Leuze-En-Hainaut 4", "uit": "278 Ixelles CC 8"},
-      {"tr": "", "ur": "", "thuis": "909 Philippeville 2", "uit": "518 Soignies 1"},
-      {"tr": "", "ur": "", "thuis": "549 Saint-Ghislain 2", "uit": "525 CELB Anderlues 4"},
-      {"tr": "", "ur": "", "thuis": "953 Nivelles 1", "uit": "418 VPTD Geraardsbergen 2"},
-      {"tr": "", "ur": "", "thuis": "228 Dworp 3", "uit": "511 EDC 3"}
+      {"tr": "1.5", "ur": "2.5", "thuis": "230 Leuven Centraal 11", "uit": "551 HCC Jurbise 2"},
+      {"tr": "1.5", "ur": "2.5", "thuis": "541 Leuze-En-Hainaut 4", "uit": "278 Ixelles CC 8"},
+      {"tr": "3.5", "ur": "0.5", "thuis": "909 Philippeville 2", "uit": "518 Soignies 1"},
+      {"tr": "3", "ur": "1", "thuis": "549 Saint-Ghislain 2", "uit": "525 CELB Anderlues 4"},
+      {"tr": "2", "ur": "2", "thuis": "953 Nivelles 1", "uit": "418 VPTD Geraardsbergen 2"},
+      {"tr": "3.5", "ur": "0.5", "thuis": "228 Dworp 3", "uit": "511 EDC 3"}
     ]
   },
   {
