@@ -51,12 +51,12 @@
     "ronde": "ronde 5",
     "datum": "20-12-2026",
     "uitslagen": [
-      {"tr": "", "ur": "", "thuis": "901 Namur Echecs 3", "uit": "551 HCC Jurbise 1"},
-      {"tr": "", "ur": "", "thuis": "901 Namur Echecs 4", "uit": "278 Ixelles CC 5"},
-      {"tr": "", "ur": "", "thuis": "239 Boitsfort 4", "uit": "501 CREC Charleroi 2"},
-      {"tr": "", "ur": "", "thuis": "902 CES 2", "uit": "525 CELB Anderlues 2"},
-      {"tr": "", "ur": "", "thuis": "548 Caissa Europe 4", "uit": "514 MCC 2"},
-      {"tr": "", "ur": "", "thuis": "228 Dworp 2", "uit": "511 EDC 1"}
+      {"tr": "2.5", "ur": "1.5", "thuis": "901 Namur Echecs 3", "uit": "551 HCC Jurbise 1"},
+      {"tr": "3", "ur": "1", "thuis": "901 Namur Echecs 4", "uit": "278 Ixelles CC 5"},
+      {"tr": "3", "ur": "1", "thuis": "239 Boitsfort 4", "uit": "501 CREC Charleroi 2"},
+      {"tr": "1.5", "ur": "2.5", "thuis": "902 CES 2", "uit": "525 CELB Anderlues 2"},
+      {"tr": "0", "ur": "4", "thuis": "548 Caissa Europe 4", "uit": "514 MCC 2"},
+      {"tr": "1", "ur": "3", "thuis": "228 Dworp 2", "uit": "511 EDC 1"}
     ]
   },
   {
